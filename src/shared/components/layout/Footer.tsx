@@ -19,7 +19,7 @@ export default function Footer() {
                 <div>
                     <h3 className="font-bold mb-4">Légal</h3>
                     <div className="space-y-3">
-                        <Link to="/legal-notice" className="block hover:text-gt-black transition-colors">Mentions légales</Link>
+                        <Link to="/mentions-legales" className="block hover:text-gt-black transition-colors">Mentions légales</Link>
                         <Link to="/rgpd" className="block hover:text-gt-black transition-colors">Politique de confidentialité</Link>
                         <Link to="/cgu" className="block hover:text-gt-black transition-colors">CGU</Link>
                     </div>

@@ -34,7 +34,7 @@ const router = createBrowserRouter([
                 //element: <RessourcesPage/>
             },
             {
-                path: '/profile',
+                path: '/profil',
                 //element: <ProfilPage/>
             },
             {
@@ -43,7 +43,7 @@ const router = createBrowserRouter([
                 element: <AccountDebugPage />
             },
             {
-                path: "/legal-notice",
+                path: "/mentions-legales",
                 element: <LegalNoticePage />
             },
             {

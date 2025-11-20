@@ -43,7 +43,7 @@ export default function NavBar({ isAuthenticated = false }: NavBarProps) {
 
                             <div className="flex items-center gap-4">
                                 <Link
-                                    to="/profile"
+                                    to="/profil"
                                     className="w-10 h-10 rounded-full flex items-center justify-center transition-colors bg-gt-green hover:bg-gt-dark-green"
                                 >
                                     <User size={20} className="text-white" />
@@ -81,7 +81,7 @@ export default function NavBar({ isAuthenticated = false }: NavBarProps) {
                                 onLogout()
                                 closeMobileProfile()
                             }}
-                            isActive={isActive('/profile')}
+                            isActive={isActive('/profil')}
                         />
                     </div>
                 </nav>
@@ -121,11 +121,11 @@ export default function NavBar({ isAuthenticated = false }: NavBarProps) {
                 {/* Mobile - bottom actions */}
                 <nav className="md:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 z-50">
                     <div className="flex">
-                        <Link to="/login" className="flex-1 py-3 text-center text-gt-dark-green hover:bg-gt-light-grey transition-colors">
+                        <Link to="/connexion" className="flex-1 py-3 text-center text-gt-dark-green hover:bg-gt-light-grey transition-colors">
                             Connexion
                         </Link>
 
-                        <Link to="/signup" className="flex-1 py-3 text-center bg-gt-green text-white hover:bg-gt-dark-green transition-colors">
+                        <Link to="/inscription" className="flex-1 py-3 text-center bg-gt-green text-white hover:bg-gt-dark-green transition-colors">
                             Inscription
                         </Link>
                     </div>
