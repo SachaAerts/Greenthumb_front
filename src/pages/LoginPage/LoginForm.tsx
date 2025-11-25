@@ -58,12 +58,12 @@ export default function LoginForm() {
                     </section>
                 </div>
 
-                <a
-                    href="#"
+                <Link
+                    to="/mdp-oubli"
                     className="text-xs text-gt-green text-left mt-1 hover:underline"
                 >
                     Mot de passe oublié ?
-                </a>
+                </Link>
 
                 <SubmitButton isSubmitting={isSubmitting}/>
                 <SeparatorWithText />

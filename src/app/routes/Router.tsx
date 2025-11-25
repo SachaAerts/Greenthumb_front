@@ -7,9 +7,12 @@ import LoginPage from "@/pages/LoginPage/LoginPage.tsx";
 import AccountDebugPage from "@/pages/AccountDebugPage.tsx";
 import {accountLoader} from "@/app/routes/accountLoader.ts";
 import VerifyEmailPage from "@/pages/VerifyEmailPage/VerifyEmailPage.tsx";
-import LegalNoticePage from "@/pages/Legal/LegalNoticePage.tsx";
-import PrivacyPolicyPage from "@/pages/Legal/PrivacyPolicyPage.tsx";
-import TermsOfUsePage from "@/pages/Legal/TermsOfUsePage.tsx";
+import LegalNoticePage from "@/pages/LegalPages/LegalNoticePage.tsx";
+import PrivacyPolicyPage from "@/pages/LegalPages/PrivacyPolicyPage.tsx";
+import TermsOfUsePage from "@/pages/LegalPages/TermsOfUsePage.tsx";
+import ForgotPasswordPage from "@/pages/ForgotPasswordPage/ForgotPasswordPage.tsx";
+import VerifyCodePage from "@/pages/ForgotPasswordPage/VerifyCodePage.tsx";
+import ResetPasswordPage from "@/pages/ForgotPasswordPage/ResetPasswordPage.tsx";
 
 const router = createBrowserRouter([
     {
@@ -53,6 +56,18 @@ const router = createBrowserRouter([
             {
                 path: "/cgu",
                 element: <TermsOfUsePage />
+            },
+            {
+                path: "/mdp-oubli",
+                element: <ForgotPasswordPage />
+            },
+            {
+                path: "/code-verif",
+                element: <VerifyCodePage />
+            },
+            {
+                path: "/reinitialisation-mdp",
+                element: <ResetPasswordPage />
             },
         ],
     },
